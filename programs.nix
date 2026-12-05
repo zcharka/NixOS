@@ -39,6 +39,7 @@
   bibata-cursors
   android-tools
   codex
+  sbctl
 
   (python3.withPackages (python-pkgs: with python-pkgs; [
         pip
