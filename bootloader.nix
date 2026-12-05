@@ -8,9 +8,9 @@ boot.loader.limine = {
   maxGenerations = 5;
   efiSupport = true;
   secureBoot = {
-    enable = true;
-    autoGenerateKeys = true;
-    autoEnrollKeys.enable = true;
+    enable = false;
+    autoGenerateKeys = false;
+    autoEnrollKeys.enable = false;
   };
 };
 
