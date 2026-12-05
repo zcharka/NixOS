@@ -7,7 +7,7 @@ boot.loader.limine = {
   enable = true;
   maxGenerations = 5;
   efiSupport = true;
-  secureBoot.enable = true;
+  secureBoot.enable = false;
 };
 
 #nix.gc = {
