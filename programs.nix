@@ -40,6 +40,7 @@
   android-tools
   codex
   sbctl
+  epic-games-launcher
 
   (python3.withPackages (python-pkgs: with python-pkgs; [
         pip
